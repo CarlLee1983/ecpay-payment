@@ -1,0 +1,58 @@
+{
+    "name": "carllee/ecpay-payment",
+    "description": "綠界全方位金流 SDK - ECPay Payment Gateway SDK",
+    "type": "library",
+    "license": "MIT",
+    "keywords": [
+        "ecpay",
+        "payment",
+        "gateway",
+        "taiwan",
+        "credit-card",
+        "atm",
+        "cvs"
+    ],
+    "authors": [
+        {
+            "name": "Carl Lee",
+            "email": "carl@example.com"
+        }
+    ],
+    "require": {
+        "php": "^8.3",
+        "carllee1983/ecpay-core": "^1.0",
+        "guzzlehttp/guzzle": "^7.0"
+    },
+    "require-dev": {
+        "phpunit/phpunit": "^10.0|^11.0",
+        "mockery/mockery": "^1.6",
+        "orchestra/testbench": "^8.0|^9.0",
+        "squizlabs/php_codesniffer": "^3.7"
+    },
+    "autoload": {
+        "psr-4": {
+            "CarlLee\\EcPayPayment\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "CarlLee\\EcPayPayment\\Tests\\": "tests/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "CarlLee\\EcPayPayment\\Laravel\\EcPayPaymentServiceProvider"
+            ],
+            "aliases": {
+                "EcPayPayment": "CarlLee\\EcPayPayment\\Laravel\\Facades\\EcPayPayment"
+            }
+        }
+    },
+    "config": {
+        "sort-packages": true
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true
+}
+
