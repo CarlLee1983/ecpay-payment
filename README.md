@@ -5,7 +5,7 @@
 ## 安裝
 
 ```bash
-composer require carllee/ecpay-payment
+composer require carllee1983/ecpay-payment
 ```
 
 ## 環境需求

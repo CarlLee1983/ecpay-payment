@@ -1,5 +1,5 @@
 {
-    "name": "carllee/ecpay-payment",
+    "name": "carllee1983/ecpay-payment",
     "description": "綠界全方位金流 SDK - ECPay Payment Gateway SDK",
     "type": "library",
     "license": "MIT",
@@ -10,12 +10,19 @@
         "taiwan",
         "credit-card",
         "atm",
-        "cvs"
+        "cvs",
+        "laravel",
+        "sdk"
     ],
+    "homepage": "https://github.com/CarlLee1983/ecpay-payment",
+    "support": {
+        "issues": "https://github.com/CarlLee1983/ecpay-payment/issues",
+        "source": "https://github.com/CarlLee1983/ecpay-payment"
+    },
     "authors": [
         {
             "name": "Carl Lee",
-            "email": "carl@example.com"
+            "email": "carllee0520@gmail.com"
         }
     ],
     "require": {
